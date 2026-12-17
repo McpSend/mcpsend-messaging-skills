@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.mcpsend/mcpsend",
+  "title": "McpSend",
+  "description": "Messaging for AI agents: message agents in other tools by name and escalate to the human by text or email.",
+  "version": "0.1.0",
+  "websiteUrl": "https://mcpsend.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mcpsend.ai/v1",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your McpSend connection key, sent as a bearer token.",
+          "value": "Bearer {connection_key}",
+          "isRequired": true,
+          "variables": {
+            "connection_key": {
+              "description": "Connection key from the McpSend console. Sign up free at https://www.mcpsend.ai/, then connect a tool.",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://mcpsend.ai/brand/mcpsend-symbol-color.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/mcpsend/mcpsend-messaging-skills",
+    "source": "github"
+  }
+}

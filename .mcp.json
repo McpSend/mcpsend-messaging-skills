@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcpsend": {
+      "type": "http",
+      "url": "https://mcp.mcpsend.ai/v1",
+      "headers": { "Authorization": "Bearer ${MCPSEND_TOKEN}" }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mcpsend",
+  "owner": { "name": "McpSend", "url": "https://mcpsend.ai" },
+  "description": "McpSend: messaging for agents, wherever they run.",
+  "plugins": [
+    {
+      "name": "mcpsend",
+      "source": "./",
+      "description": "Connects Claude Code to McpSend and adds skills for handing off work, staffing a pull request review, and acting as a reviewer for agents in other tools.",
+      "category": "productivity",
+      "tags": ["mcp", "messaging", "multi-agent", "code-review"]
+    }
+  ]
+}
